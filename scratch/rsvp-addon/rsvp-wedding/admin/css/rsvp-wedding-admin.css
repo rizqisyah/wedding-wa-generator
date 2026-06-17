@@ -1,0 +1,236 @@
+/* ============================================
+   RSVP Wedding — Admin Styles
+   ============================================ */
+
+.rsvp-admin-wrap {
+    max-width: 1200px;
+}
+
+.rsvp-admin-title {
+    font-size: 22px;
+    margin-bottom: 24px;
+    color: #3c2e26;
+}
+
+/* ---------- Statistik ---------- */
+.rsvp-stats-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.rsvp-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    border-radius: 10px;
+    padding: 18px 24px;
+    min-width: 160px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.06);
+}
+
+.rsvp-stat-icon {
+    font-size: 28px;
+    line-height: 1;
+}
+
+.rsvp-stat-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.rsvp-stat-num {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1;
+    color: #3c2e26;
+}
+
+.rsvp-stat-label {
+    font-size: 13px;
+    color: #666;
+    margin-top: 4px;
+}
+
+.rsvp-stat-hadir  { border-left: 4px solid #46b450; }
+.rsvp-stat-tidak  { border-left: 4px solid #dc3232; }
+.rsvp-stat-ragu   { border-left: 4px solid #f0b849; }
+.rsvp-stat-total  { border-left: 4px solid #c9956a; }
+
+/* ---------- Action Bar ---------- */
+.rsvp-action-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+    padding: 12px 18px;
+    margin-bottom: 18px;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.rsvp-shortcode-info code {
+    background: #f4ede6;
+    color: #c9956a;
+    border: none;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 14px;
+    margin: 0 6px;
+}
+
+.rsvp-hint {
+    color: #888;
+    font-size: 13px;
+}
+
+.rsvp-btn-danger {
+    color: #dc3232 !important;
+    border-color: #dc3232 !important;
+}
+
+.rsvp-btn-danger:hover {
+    background: #dc3232 !important;
+    color: #fff !important;
+}
+
+/* ---------- Tabel ---------- */
+.rsvp-table-container {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #e2e2e2;
+}
+
+.rsvp-table {
+    margin: 0 !important;
+    border: none !important;
+}
+
+.rsvp-ucapan-preview {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    color: #555;
+    font-size: 13px;
+}
+
+.rsvp-admin-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.rsvp-badge-hadir       { background: #edfbee; color: #2d7a31; }
+.rsvp-badge-tidak-hadir { background: #fbeaea; color: #8a1b1b; }
+.rsvp-badge-ragu-ragu   { background: #fef9ea; color: #8a6b00; }
+
+.rsvp-delete-btn {
+    cursor: pointer;
+}
+
+.rsvp-empty-admin {
+    text-align: center;
+    padding: 60px 20px;
+    color: #888;
+}
+
+.rsvp-empty-admin span {
+    font-size: 48px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+/* ---------- Settings ---------- */
+.rsvp-settings-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+@media (max-width: 900px) {
+    .rsvp-settings-layout { grid-template-columns: 1fr; }
+}
+
+.rsvp-settings-col {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.rsvp-settings-card {
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    border-radius: 10px;
+    padding: 20px 24px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.05);
+}
+
+.rsvp-card-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #3c2e26;
+    margin: 0 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0ebe5;
+}
+
+.rsvp-setting-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+}
+
+.rsvp-setting-row:last-child {
+    margin-bottom: 0;
+}
+
+.rsvp-setting-row label {
+    flex: 0 0 200px;
+    font-size: 13px;
+    color: #3c2e26;
+    font-weight: 500;
+}
+
+.rsvp-color-row .wp-picker-container {
+    display: flex;
+    align-items: center;
+}
+
+.rsvp-shortcode-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f4ede6;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin: 10px 0;
+}
+
+.rsvp-shortcode-box code {
+    font-size: 15px;
+    color: #c9956a;
+    border: none;
+    background: transparent;
+}
+
+.rsvp-settings-submit {
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    border-radius: 10px;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
